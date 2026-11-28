@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>STYLE STORE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <img src="images/a9becbab-f440-4f7c-8371-f6eacde1ca87 (1).png" width="100" alt="Logo">
+    <h1>STYLE STORE</h1>
+    <p>Магазин одягу та взуття</p>
+
+    <nav>
+        <a href="#brands">Бренди</a>
+        <button onclick="showCart()">🛒 Кошик (<span id="cart-count">0</span>)</button>
+       
+        <nav>
+    <a href="index.html">Головна</a>
+    <a href="about.html">Про нас</a>
+</nav>
+    </nav>
+</header>
+
+<!-- ПОШУК -->
+<section class="search-section">
+    <h2>Знайди свій стиль</h2>
+    <p>Обирай найкращий одяг та взуття</p>
+    <input type="text" id="search" placeholder="Пошук товарів...">
+</section>
+
+<!-- БРЕНДИ -->
+<h2 id="brands">Наші бренди</h2>
+
+<div class="brands">
+    <div>Nike</div>
+    <div>Adidas</div>
+    <div>Puma</div>
+    <div>Jordan</div>
+    <div>New Balance</div>
+    <div>Reebok</div>
+    <div>Under Armour</div>
+    <div>Asics</div>
+</div>
+
+<!-- КАРУСЕЛЬ -->
+<h2>Наша колекція</h2>
+
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/7a655f00-d71c-455b-bdae-6ebbcd200d0a.png" class="d-block w-100" alt="Колекція 1">
+        </div>
+        <div class="carousel-item">
+            <img src="images/cc37f859-7d48-45b2-addc-9e7d98b82c06.png" class="d-block w-100" alt="Колекція 2">
+        </div>
+        <div class="carousel-item">
+            <img src="images/2e0476d8-be53-4c27-be48-89b586022945.png" class="d-block w-100" alt="Колекція 3">
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<div class="products">
+
+    <!-- NIKE -->
+    <div class="product" data-name="Nike Air Hoodie">
+        <img src="images/shopping.webp" alt="Nike Hoodie">
+        <h3>Кросівки Nike Free Metcon 7 EUR</h3>
+        <p>5679,00 грн</p>
+        <button onclick="buy('Кросівки Nike Free Metcon 7 EUR', 1899)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Nike Sneakers">
+        <img src="images/shopping (2).webp" alt="Nike Sneakers">
+        <h3>Кросівки Nike Air Max DN8 GS SSCT IO1910-001 р</h3>
+        <p>3599,00 грн</p>
+        <button onclick="buy('Кросівки Nike Air Max DN8 GS SSCT IO1910-001 р', 3299)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Nike T-Shirt">
+        <img src="images/shopping (1).webp" alt="Nike T-Shirt">
+        <h3>Жіночі Nike Dunk Low</h3>
+        <p>3399,00 грн</p>
+        <button onclick="buy('Жіночі Nike Dunk Low', 999)">Купити</button>
+    </div>
+
+    <!-- ADIDAS -->
+    <div class="product" data-name="Adidas Hoodie">
+        <img src="images/shopping (3).webp" alt="Adidas Hoodie">
+        <h3>adidas Тренери Courtblock</h3>
+        <p>1999,00 грн</p>
+        <button onclick="buy('adidas Тренери Courtblock', 1799)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Adidas Shoes">
+        <img src="images/shopping (4).webp" alt="Adidas Shoes">
+        <h3>Кофта adidas Essentials</h3>
+        <p>2299,00 грн</p>
+        <button onclick="buy('Кофта adidas Essentials', 2799)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Adidas T-Shirt">
+        <img src="images/shopping (5).webp" alt="Adidas T-Shirt">
+        <h3>Children adidas Снікерcи</h3>
+        <p>1999,00 грн</p>
+        <button onclick="buy('Children adidas Снікерcи', 899)">Купити</button>
+    </div>
+
+    <!-- PUMA -->
+    <div class="product" data-name="Puma Sneakers">
+        <img src="images/shopping (6).webp">
+        <h3>Puma EVOSTRIPE Full-Zip Hoodie Men</h3>
+        <p>1769,00 грн</p>
+        <button onclick="buy('Puma EVOSTRIPE Full-Zip Hoodie Men', 2499)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Puma T-Shirt">
+        <img src="images/90253905-main-670x705_-jpg-84.webp" alt="Puma T-Shirt">
+        <h3>Куртка чоловіча Puma Mono Black 688367-01</h3>
+        <p>5790,00 грн</p>
+        <button onclick="buy('Куртка чоловіча Puma Mono Black 688367-01', 799)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Puma Hoodie">
+        <img src="images/shopping (7).webp" alt="Puma Hoodie">
+        <h3>Кеди PUMA Ca Match 40077915</h3>
+        <p>1920,00 грн</p>
+        <button onclick="buy('Кеди PUMA Ca Match 40077915', 1599)">Купити</button>
+    </div>
+
+    <!-- JORDAN -->
+    <div class="product" data-name="Jordan Sneakers">
+        <img src="images/shopping (8).webp" alt="Jordan Sneakers">
+        <h3>Кросівки чоловічі Jordan 4 Rm Orange/Black (FQ7939-007)</h3>
+        <p>6249,00 грн</p>
+        <button onclick="buy('Кросівки чоловічі Jordan 4 Rm Orange/Black (FQ7939-007)', 3999)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Jordan Hoodie">
+        <img src="images/shopping (9).webp" alt="Jordan Hoodie">
+        <h3>Кофта дитяча Jordan Essentials Crew Black</h3>
+        <p>1049,00 грн</p>
+        <button onclick="buy('Кофта дитяча Nike Jordan Essentials Crew Black', 2299)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Jordan T-Shirt">
+        <img src="images/shopping (10).webp" alt="Jordan T-Shirt">
+        <h3>Чоловічі кросівки JORDAN COURTSIDE 23</h3>
+        <p>7110,00 грн</p>
+        <button onclick="buy('Чоловічі кросівки JORDAN COURTSIDE 23', 1199)">Купити</button>
+    </div>
+
+    <!-- NEW BALANCE -->
+    <div class="product" data-name="New Balance Shoes">
+        <img src="images/shopping (11).webp" alt="New Balance Shoes">
+        <h3>Жіночі Кросівки New Balance 574</h3>
+        <p>5699,00 грн</p>
+        <button onclick="buy('Жіночі Кросівки New Balance 574', 3499)">Купити</button>
+    </div>
+
+    <div class="product" data-name="New Balance Hoodie">
+        <img src="images/shopping (12).webp" alt="New Balance Hoodie">
+        <h3>New Balance Шапка '47 Cuff Knit Hat</h3>
+        <p>1629,00 грн</p>
+   <button onclick="buy('New Balance Шапка \'47 Cuff Knit Hat', 1629)">Купити</button>
+ </div>
+
+    <div class="product" data-name="New Balance T-Shirt">
+        <img src="images/0e704b1c0de75ddfe82f5c1f564ccc98.jpg" alt="New Balance T-Shirt">
+        <h3>New Balance Футболка р</h3>
+        <p>649,00 грн</p>
+        <button onclick="buy('New Balance Футболка р', 999)">Купити</button>
+    </div>
+
+    <!-- REEBOK -->
+    <div class="product" data-name="Reebok Sneakers">
+        <img src="images/shopping (13).webp" alt="Reebok Sneakers">
+        <h3>Reebok Royal Complete Pmw</h3>
+        <p>2190,00 грн</p>
+        <button onclick="buy('Reebok Royal Complete Pmw', 2299)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Reebok Hoodie">
+        <img src="images/shopping (14).webp" alt="Reebok Hoodie">
+        <h3>Чоловічий Reebok Світшот</h3>
+        <p>1649,00 грн</p>
+        <button onclick="buy('Чоловічий Reebok Світшот', 1499)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Reebok T-Shirt">
+        <img src="images/shopping (15).webp" alt="Reebok T-Shirt">
+        <h3>Кросівки для тренувань чоловічі Reebok Nano Gym moon/black/flash orange</h3>
+        <p>3269,00 грн</p>
+        <button onclick="buy('Кросівки для тренувань чоловічі Reebok Nano Gym moon/black/flash orange', 899)">Купити</button>
+    </div>
+
+    <!-- UNDER ARMOUR -->
+    <div class="product" data-name="Under Armour Hoodie">
+        <img src="images/shopping (16).webp" alt="Under Armour Hoodie">
+        <h3>Шапка Under Armour Men's Storm Launch Beanie</h3>
+        <p>931,00 грн</p>
+   <button onclick="buy('Шапка Under Armour Men\'s Storm Launch Beanie', 931)">Купити</button>
+ </div>
+
+    <div class="product" data-name="Under Armour Shoes">
+        <img src="images/shopping (17).webp" alt="Under Armour Shoes">
+        <h3>Under Armour Cotton Performance Боксери 3</h3>
+        <p>1185,00 грн</p>
+        <button onclick="buy('Under Armour Cotton Performance Боксери 3', 2899)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Under Armour T-Shirt">
+        <img src="images/shopping (18).webp" alt="Under Armour T-Shirt">
+        <h3>Under Armour Women's Кепка Blitzing Adj 1376705-100 OS</h3>
+        <p>1390,00 грн</p>
+  <button onclick="buy('Under Armour Women\'s Кепка Blitzing Adj 1376705-100 OS', 1390)">Купити</button>  
+</div>
+
+   
+    <!-- ASICS -->
+    <div class="product" data-name="Asics Running Shoes">
+        <img src="images/shopping (19).webp" alt="Asics Running Shoes">
+        <h3>Кросівки для бігу чоловічі Asics Gel-Contend 10</h3>
+        <p>2722,00 грн</p>
+        <button onclick="buy('Кросівки для бігу чоловічі Asics Gel-Contend 10', 3299)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Asics T-Shirt">
+        <img src="images/shopping (20).webp" alt="Asics T-Shirt">
+        <h3>Штани Asics FLEECE RELAXED PANT</h3>
+        <p>1099,00 грн</p>
+        <button onclick="buy('Штани Asics FLEECE RELAXED PANT', 1099)">Купити</button>
+    </div>
+
+    <div class="product" data-name="Asics Hoodie">
+        <img src="images/shopping (21).webp" alt="Asics Hoodie">
+        <h3>Кросівки для бігу чоловічі Asics Noosa TRI 16</h3>
+        <p>5299,00 грн</p>
+        <button onclick="buy('Кросівки для бігу чоловічі Asics Noosa TRI 16', 1799)">Купити</button>
+    </div>
+
+</div>
+<!-- ОБРАНЕ -->
+<h2>❤️ Обрані товари</h2>
+<div id="favorites" class="products">
+    <p>Тут будуть твої улюблені товари</p>
+</div>
+
+<!-- КОШИК -->
+<div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+        <button class="close-cart" onclick="closeCart()">✕</button>
+        <h2>🛒 Мій кошик</h2>
+        <div id="cart-items">
+            <p>Кошик поки порожній</p>
+        </div>
+        <h3>Разом: <span id="total">0</span> грн</h3>
+        <button onclick="clearCart()">Очистити кошик</button>
+        <button onclick="orderCart()">Замовити</button>
+    </div>
+</div>
+
+<footer>
+    <h2>STYLE STORE</h2>
+    <p>Дякуємо, що обираєте нас!</p>
+    <p>Одягайся стильно. Відчувай себе впевнено.</p>
+    <p>© 2026 STYLE STORE</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
